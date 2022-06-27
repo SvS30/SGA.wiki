@@ -17,6 +17,10 @@ Un algoritmo genético es una técnica de inteligencia artificial inspirada en l
 <details> <summary>Explicación de Métodos</summary>
 Para poder llevar a cabo estos algoritmos, y saber la solución o el conjunto de soluciones, es necesario que la población (individuos) pase por acciones semejantes a las que actúan en la evolución biológica (selección, cruza, mutación). En este caso, nuestra población pasó por estos métodos:
 
+- Selección (Competencia): aleatorizar parejas
+  - Dado el conjunto de individuos, estos se desordenaran.
+  - Una vez desordenados, se escogerán parejas secuencialmente, con ello aseguramos que la "genética" o "descendencia" sea más diversa y genere mejores individuos.
+
 - Cruza: punto de cruza aleatorio.
   - Generando un valor aleatorio <code>[1 y m-1]</code> `(m = número de bits en los individuos)`, esto se le conocerá como `punto de cruza`.
   - Seleccionar parejas en los individuos `desordenados`.
